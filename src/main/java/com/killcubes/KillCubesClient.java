@@ -66,7 +66,7 @@ public class KillCubesClient implements ClientModInitializer {
             double vz = (world.random.nextDouble() - 0.5) * 0.45;
 
             BlockStateParticleEffect chosen = (i % 4 == 0) ? accentEffect : cubeEffect;
-            world.addParticle(chosen, x, y, z, vx, vy, vz);
+            world.addParticle(chosen, true, false, x, y, z, vx, vy, vz);
         }
     }
 }
