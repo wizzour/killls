@@ -1,5 +1,5 @@
 plugins {
-    id 'fabric-loom' version '1.11-SNAPSHOT'
+    id 'fabric-loom' version '1.13-SNAPSHOT'
     id 'maven-publish'
 }
 
@@ -19,7 +19,6 @@ dependencies {
     mappings "net.fabricmc:yarn:1.21.11+build.1:v2"
     modImplementation "net.fabricmc:fabric-loader:0.16.10"
 
-    // Подключаем только нужный модуль для событий тика, без проблемного fabric-content-registries-v0
     modImplementation fabricApi.module("fabric-lifecycle-events-v1", "0.141.7+1.21.11")
 }
 
